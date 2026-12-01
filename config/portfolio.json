@@ -1,10 +1,10 @@
 {
   "version": "2.2",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "fx": {
     "USDCNY": 6.6676,
     "HKDCNY": 0.8514,
-    "updated_at": "2026-12-01 22:59",
+    "updated_at": "2026-12-02 06:10",
     "note": "云端自动化运行时通过 open.er-api.com 更新"
   },
   "alert_schedule": {
